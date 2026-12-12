@@ -1,0 +1,14 @@
+# ==============================================================================
+# Embedded Racing - DIY Arduino Car Controller (Python Bridge Dependencies)
+# Install with: pip install -r requirements.txt
+# ==============================================================================
+
+# Serial communication with the Arduino Uno R3 (auto-detects COM / ttyACM ports)
+pyserial>=3.5
+
+# Cross-platform keyboard emulation (used on Windows and Linux X11)
+pynput>=1.7.6
+
+# Linux kernel input/uinput interface (used for Wayland keyboard injection
+# and virtual Xbox 360 gamepad emulation; automatically skipped on Windows/macOS)
+evdev>=1.6.1; sys_platform == "linux"
